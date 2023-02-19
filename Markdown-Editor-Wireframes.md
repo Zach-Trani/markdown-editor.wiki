@@ -1,0 +1,1 @@
+![](https://github.com/Zach-Trani/markdown-editor/blob/main/src/media/markdown-editor-desktop.png?raw=true)
